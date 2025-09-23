@@ -15,7 +15,7 @@ int main() {
     result = (a/b) + fixed;
 
     cout.precision(3);
-    cout << "\nResult: " << result << endl;
+    cout << "\nResult's expression { (a / b) + fixed }: " << result << endl;
 
     return 0;
 }

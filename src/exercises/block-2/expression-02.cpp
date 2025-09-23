@@ -17,10 +17,10 @@ int main() {
     cout << "Insert D value: ";
     cin >> d;
 
-    result = (a+b) / (c+d);
+    result = (a + b) / (c + d);
 
     cout.precision(3);
-    cout << "\nResult: " << result << endl;
+    cout << "\nResult's expression { (a + b) / (c + d) }: " << result << endl;
 
     return 0;
 }
